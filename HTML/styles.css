@@ -1,0 +1,47 @@
+/* Universal Selector */
+      *{
+        color: teal;
+      }  /*go and see output*/
+
+      /* Apply tagName selector 
+        tagName{
+           style
+        }
+      */
+
+      h1{
+        color: tomato;
+        background-color: wheat;
+      }
+
+      p{
+        color: blueviolet;
+      }
+      /* see out put : all p tags will have same color*/
+
+      h2{
+        color: seagreen;
+      }
+      /* see out put : all h2 tags will have same color*/
+
+
+      /*  To apply different style  */
+      #p1{
+        background-color: tan;
+      }
+      /* see out put : 1st p tag and 2nd p tag  will have different color*/
+
+      #head1{
+        color: sienna;
+      }
+
+     /* see out put : 1st h2 tag and 2nd h2tag  will have different color*/
+
+      .com{
+        background-color: springgreen;
+      }
+
+      .comm2{
+        color: black;
+      }
+    

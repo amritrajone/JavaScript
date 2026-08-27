@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- ! HERE IS THE PLACE WE HAVE TO STYLE HTML ELEMENTS -->
+     <style>
+      /* Universal Selector */
+      /* *{
+        color: teal;
+      }  go and see output */
+
+      /* Apply tagName selector 
+        tagName{
+           //style
+        }
+      */
+/* 
+      h1{
+        color: tomato;
+        background-color: wheat;
+      } */
+
+      /* p{
+        color: blueviolet;
+      } */
+      /* see out put : all p tags will have same color*/
+/* 
+      h2{
+        color: seagreen;
+      } */
+      /* see out put : all h2 tags will have same color*/
+
+
+      /*  To apply different style  */
+      /* #p1{
+        background-color: tan;
+      } */
+      /* see out put : 1st p tag and 2nd p tag  will have different color*/
+
+      /* #head1{
+        color: sienna;
+      } */
+
+     /* see out put : 1st h2 tag and 2nd h2tag  will have different color*/
+
+      /* .com{
+        background-color: springgreen;
+      }
+
+      .comm2{
+        color: black;
+      } */
+    
+
+     </style>
+
+</head>
+<body>
+    
+    <!-- 
+    ^ universal selector : Apply same styles for all elemnts   (*)
+    ^ tagName: it'll apply styles for that specific tag only
+    ^ id, class,  : Specific element -> specific
+      & id="idValue"  :  Unique style for elements  -> #idValue   99.95% unique
+        id="hello"   ->  #hello
+
+     & class="classValue" : same style for different elements   -> .classValue
+                           & different styles for same element
+                           & one element can have multiople classes
+        class="c1"   ->  .c1
+        class="c1 c2"
+    -->'
+    
+    <!-- ! inline CSS  :  <pre style="">Lorem ipsum</pre>
+     !     internal CSS :  CSS and html are seperated... but bothe are written in same file
+     !     external CSS : CSS is written in a separate file and linked to the HTML file -->
+
+
+    <h1>Learning CSS Basics</h1>
+
+    <p id="p1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque possimus totam sequi enim distinctio suscipit facilis unde in laborum quasi. Inventore, error at deleniti quisquam officia labore neque commodi rerum!
+    Dolore mollitia blanditiis ut itaque saepe quibusdam deserunt rem laborum possimus odit eius nisi amet, ad neque consequuntur facere voluptas quae sapiente quo modi consequatur voluptates. Sunt quae facilis delectus!
+    Hic earum quisquam minus facere non, deserunt incidunt ea officiis, porro nisi est maxime? Tempore sapiente voluptatibus tempora illo consequuntur deserunt quibusdam officiis voluptate? Qui labore officiis necessitatibus sunt commodi.</p>
+
+    <pre>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque perferendis debitis alias architecto quam cum? Eum unde magni sunt optio, veniam neque repellendus sint doloremque officia! Obcaecati sunt molestias itaque!</pre>
+
+    <h2 id="head1">What is CSS</h2>
+
+    <p class="comm2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, quidem dicta mollitia illum laboriosam impedit nihil deleniti aliquam inventore sit ut, voluptate facilis maxime enim, at sed sunt. Soluta, facere?</p>
+    
+    <!--  Same backgroundcolor for h2 and pre -->
+    <h2 class="com">Where to use CSS</h2>
+    <pre class="com comm2">
+         Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+         Rerum, sapiente quam? Recusandae, vero aliquam fugit architecto
+         laborum temporibus eos laboriosam! Possimus alias quisquam dolore, 
+         veniam voluptas hic ea a culpa.
+         Rem at ipsa omnis perferendis, beatae vitae eos, cupiditate ea soluta porro,
+         maxime eum illo. Dolorum a optio sit sed earum, corporis ea, vitae animi dolores possimus suscipit, facere fugit.</pre>
+</body> 
+</html>

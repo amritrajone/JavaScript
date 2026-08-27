@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <!-- ! forms : To take info from user -->
+     <!-- ? <label></label> :  It is used represent the data to be entered in a user input field 
+      ? <input> : It is used to take the ifo from user-->
+      
+    <form action="">
+        <!--  & PROGRAMMATIC RELATION BETWEEN LABEL TAG AND INPUT
+          ? for="textData"
+          ? id="textData" -->
+           <label for="user">UserName : </label>
+           <input type="text"  id="user" placeholder="Enter Username">
+
+           <br><br>
+
+           <!-- ~  text@ajksdf -->
+
+           <label for="">Email : </label>
+           <input type="email" placeholder="Enter Email" required>
+
+           <br><br>
+           <label for="">Password :</label>
+           <input type="password" placeholder="Enter Password">
+
+           <br><br>
+
+           <!-- ?  Radio buttons and check boxes -->
+            <!-- & PROGRAMMATIC RELATION BETWEEN RADIO BUTTONS
+             ?name="textDAta" -->
+            <label for="">
+                Gender :
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gend">Female
+                <input type="radio" name="gender">Others
+            </label>
+
+            <br><br>
+            <!-- CheckBox -->
+             <label for="">Skills : 
+                <input type="checkbox">Java Script
+                <input type="checkbox">HTML 
+                <input type="checkbox">CSS
+             </label>
+<br><br><br>
+
+            <!--  ~ DROP DOWN -->
+              <!-- ? <select> </select> 
+               ?   options in drop down :  <option> </option>-->
+                <select name="" id="">
+                    <option value="" selected disabled>Select Country</option>
+                    <option value="">India</option>
+                    <option value="">China</option>
+                    <option value="">Japan</option>
+                    <option value="">Australia</option>
+                </select>
+             
+       <!--  & CREATION OF BUTTON -->
+         <br><br>
+         <button>Register</button>
+         <br><br>
+         <!-- ?type="submit"  :    Create a buttion 
+          ?value="Login"   : It changes the text on button-->
+         <input type="submit" value="Login">
+
+
+
+    </form>
+</body>
+</html>
